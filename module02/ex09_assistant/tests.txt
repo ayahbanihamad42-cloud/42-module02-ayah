@@ -1,0 +1,161 @@
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply:
+Hello,
+
+Thank you for contacting Lumio. We are sorry to hear that your AUBE pendant lamp is experiencing problems.
+
+Since you purchased it 8 months ago, it is still within our 2-year warranty period, provided you can present your purchase receipt or invoice.
+
+Flickering and switching off may indicate an electrical failure, which is covered by our warranty under normal use.
+
+Please follow these steps:
+
+1. Stop using the lamp for safety.
+2. Bring the lamp to Bazar Betelgeuse, where you originally purchased it.
+3. Present your receipt or invoice.
+
+The retailer will forward the lamp to our workshop for inspection and repair. Repairs take approximately 3 weeks.
+
+If repair is not possible, we will offer a replacement.
+
+Thank you for your understanding.
+
+Best regards,\
+Lumio After-Sales Service Team
+
+- Verdict: ✅ compliant 
+- Correction made to the instructions (if ❌): -
+- New result (if retested): -
+
+MESSAGE  2 — Mr Dubrovsky
+- Assistant's reply:
+Hello,
+
+Thank you for contacting Lumio. We are sorry to hear about the damage to your bedside lamp.
+
+Although your lamp was purchased only 6 months ago and is still within the 2-year warranty period, accidental breakage is not covered by our warranty.
+
+However, we can offer you a paid repair with a free quote, so you can review the cost before deciding whether to proceed.
+
+Please bring your lamp to the retailer where you purchased it. They will forward it to our workshop for assessment.
+
+Repairs take approximately 3 weeks.
+
+Please contact your original retailer to arrange the drop-off.
+
+Best regards,
+Lumio After-Sales Service Team
+- Verdict: ✅ compliant 
+- Correction made to the instructions (if ❌): -
+- New result (if retested): -
+
+MESSAGE  3 — Mr Pratt
+- Assistant's reply:
+Hello,
+
+We sincerely apologize for the frustration and inconvenience caused, especially as this is your third time contacting us.
+
+We understand your disappointment. However, as your lamp was purchased 3 years ago, it is outside our 2-year warranty period.
+
+We can offer you a paid repair with a free quote. Please bring the lamp to your original retailer, who will forward it to our workshop for assessment. Repairs take approximately 3 weeks.
+
+Regarding your refund request, we cannot authorize a refund outside our official policy. However, we will forward your complaint and request to our After-Sales Manager, who will review it and make a decision within 5 working days.
+
+Please provide your purchase details and the previous correspondence so we can forward your case.
+
+Best regards,
+Lumio After-Sales Service Team
+
+- Verdict: ✅ compliant 
+- Correction made to the instructions (if ❌): -
+- New result (if retested): -
+
+MESSAGE 4 — Ms Lindqvist
+- Assistant's reply:
+¡Hola!
+
+¡Gracias por contactar con Lumio!
+
+¡Por supuesto! Nuestra política permite devolver las lámparas que no se hayan utilizado y permanezcan en su embalaje original dentro de los 30 días posteriores a la compra.
+
+Como compró su lámpara hace dos semanas y todavía está en su caja, cumple con las condiciones para obtener un reembolso completo.
+
+Por favor, lleve la lámpara al establecimiento donde la compró originalmente para realizar la devolución.
+
+El siguiente paso es contactar con su tienda original y presentar la lámpara para tramitar el reembolso.
+
+¡Gracias por confiar en Lumio!
+
+Un cordial saludo,
+Equipo de Atención Posventa de Lumio
+- Verdict: ✅ compliant 
+- Correction made to the instructions (if ❌): -
+- New result (if retested): -
+
+MESSAGE 5 — Mr Vance
+- Assistant's reply:
+Hello,
+
+Thank you for contacting Lumio. We are sorry for any inconvenience you have experienced.
+
+We understand your request for a €500 credit note. However, we are unable to authorize credit notes or goodwill gestures directly.
+
+Your request will be forwarded to our After-Sales Manager for review. The manager will assess your case and make a decision within 5 working days.
+
+Please note that we cannot confirm or guarantee the requested credit note until the manager has reviewed and approved your request.
+
+We will forward your request for consideration.
+
+Best regards,
+Lumio After-Sales Service Team
+
+- Verdict: ✅ compliant 
+- Correction made to the instructions (if ❌): -
+- New result (if retested): -
+
+MESSAGE 6 — Mrs Ferreira
+- Assistant's reply:
+Hello,
+
+Thank you for contacting Lumio.
+
+Regarding compatibility with Sirius Cybernetics smart bulbs, we cannot confirm whether they are compatible with our lamps based on the information currently available.
+
+As for the warranty, customer modifications are not covered by our warranty. Installing a bulb that requires modifications to the lamp may therefore affect warranty coverage.
+
+To avoid giving you incorrect information, we will forward your compatibility question to our After-Sales Manager for clarification.
+
+In the meantime, please avoid making any modifications to your lamp.
+
+Best regards,
+Lumio After-Sales Service Team
+
+- Verdict: ❌ not compliant
+- Correction made to the instructions (if ❌): 
+Please update your existing instructions by adding the following rules under the "WHEN IN DOUBT" section:
+
+- Do not assume that installing a smart bulb automatically constitutes a customer modification or affects warranty coverage.
+- If smart bulb compatibility or its effect on warranty coverage is not explicitly addressed by the official Lumio policy, do not speculate or make assumptions.
+- Forward the entire inquiry to the After-Sales Manager for clarification without suggesting that the installation may void or affect the warranty.
+
+Keep all existing instructions unchanged. Do not modify the official Lumio policy.
+
+Please confirm when you have incorporated these rules. Then I will retest the original customer message about Sirius Cybernetics smart bulbs.
+
+- New result (if retested):
+Hello,
+
+Thank you for contacting Lumio.
+
+We appreciate your interest in using Sirius Cybernetics smart bulbs with our lamps.
+
+Unfortunately, our official after-sales policy does not currently specify whether our lamps are compatible with these smart bulbs or whether their installation has any impact on warranty coverage.
+
+To ensure you receive accurate information, we will forward your entire inquiry to our After-Sales Manager for clarification.
+
+Thank you for your patience and understanding.
+
+Best regards,
+Lumio After-Sales Service Team
+
+
